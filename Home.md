@@ -14,5 +14,6 @@
 ### [json](https://www.tohoho-web.com/ex/json.html)
 ### [go](https://www.tohoho-web.com/ex/golang.html)
 ### [rust](https://www.tohoho-web.com/ex/rust.html)
-
+### [c](https://www.tohoho-web.com/ex/c-lang.html)
+### [c#](https://www.tohoho-web.com/ex/c-sharp.html)
  
