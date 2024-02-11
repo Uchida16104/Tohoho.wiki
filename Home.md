@@ -16,4 +16,5 @@
 ### [rust](https://www.tohoho-web.com/ex/rust.html)
 ### [c](https://www.tohoho-web.com/ex/c-lang.html)
 ### [c#](https://www.tohoho-web.com/ex/c-sharp.html)
+### [scala](https://www.tohoho-web.com/ex/scala.html)
  
